@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<title>Ronnie Daisy Studios animated mark</title>
+<style>
+.petals { transform-origin: 256px 256px; animation: turn 12s linear infinite; }
+.bloom { transform-origin: 256px 256px; animation: bloom 3s ease-in-out infinite; }
+.core { transform-origin: 256px 256px; animation: pulse 3s ease-in-out infinite; }
+@keyframes turn { to { transform: rotate(360deg); } }
+@keyframes bloom { 0%, 100% { transform: scale(0.92); } 50% { transform: scale(1); } }
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.12); } }
+</style>
+<g class="bloom"><g class="petals">
+<path transform="translate(256 256) rotate(0)" d="M0 -72.0 C 72.0 -108.0, 62.400000000000006 -220.8, 0 -240 C -62.400000000000006 -220.8, -72.0 -108.0, 0 -72.0 Z" fill="#D9A441"/>
+<path transform="translate(256 256) rotate(0)" d="M-21.599999999999998 -148.8 L0 -172.79999999999998 L21.599999999999998 -148.8" stroke="#F7F1E6" stroke-width="8.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(256 256) rotate(45)" d="M0 -72.0 C 72.0 -108.0, 62.400000000000006 -220.8, 0 -240 C -62.400000000000006 -220.8, -72.0 -108.0, 0 -72.0 Z" fill="#C2552F"/>
+<path transform="translate(256 256) rotate(45)" d="M-21.599999999999998 -148.8 L0 -172.79999999999998 L21.599999999999998 -148.8" stroke="#F7F1E6" stroke-width="8.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(256 256) rotate(90)" d="M0 -72.0 C 72.0 -108.0, 62.400000000000006 -220.8, 0 -240 C -62.400000000000006 -220.8, -72.0 -108.0, 0 -72.0 Z" fill="#D9A441"/>
+<path transform="translate(256 256) rotate(90)" d="M-21.599999999999998 -148.8 L0 -172.79999999999998 L21.599999999999998 -148.8" stroke="#F7F1E6" stroke-width="8.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(256 256) rotate(135)" d="M0 -72.0 C 72.0 -108.0, 62.400000000000006 -220.8, 0 -240 C -62.400000000000006 -220.8, -72.0 -108.0, 0 -72.0 Z" fill="#C2552F"/>
+<path transform="translate(256 256) rotate(135)" d="M-21.599999999999998 -148.8 L0 -172.79999999999998 L21.599999999999998 -148.8" stroke="#F7F1E6" stroke-width="8.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(256 256) rotate(180)" d="M0 -72.0 C 72.0 -108.0, 62.400000000000006 -220.8, 0 -240 C -62.400000000000006 -220.8, -72.0 -108.0, 0 -72.0 Z" fill="#D9A441"/>
+<path transform="translate(256 256) rotate(180)" d="M-21.599999999999998 -148.8 L0 -172.79999999999998 L21.599999999999998 -148.8" stroke="#F7F1E6" stroke-width="8.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(256 256) rotate(225)" d="M0 -72.0 C 72.0 -108.0, 62.400000000000006 -220.8, 0 -240 C -62.400000000000006 -220.8, -72.0 -108.0, 0 -72.0 Z" fill="#C2552F"/>
+<path transform="translate(256 256) rotate(225)" d="M-21.599999999999998 -148.8 L0 -172.79999999999998 L21.599999999999998 -148.8" stroke="#F7F1E6" stroke-width="8.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(256 256) rotate(270)" d="M0 -72.0 C 72.0 -108.0, 62.400000000000006 -220.8, 0 -240 C -62.400000000000006 -220.8, -72.0 -108.0, 0 -72.0 Z" fill="#D9A441"/>
+<path transform="translate(256 256) rotate(270)" d="M-21.599999999999998 -148.8 L0 -172.79999999999998 L21.599999999999998 -148.8" stroke="#F7F1E6" stroke-width="8.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(256 256) rotate(315)" d="M0 -72.0 C 72.0 -108.0, 62.400000000000006 -220.8, 0 -240 C -62.400000000000006 -220.8, -72.0 -108.0, 0 -72.0 Z" fill="#C2552F"/>
+<path transform="translate(256 256) rotate(315)" d="M-21.599999999999998 -148.8 L0 -172.79999999999998 L21.599999999999998 -148.8" stroke="#F7F1E6" stroke-width="8.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g>
+<g class="core">
+<circle cx="256" cy="256" r="76.8" fill="#1F4D3A"/>
+<path d="M256 220.0 L292.0 256 L256 292.0 L220.0 256 Z" fill="#D9A441"/>
+<circle cx="256" cy="256" r="12.0" fill="#1F4D3A"/>
+</g>
+</svg>

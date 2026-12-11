@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280">
+<title>Ronnie Daisy Studios logo</title>
+
+<path transform="translate(140 140) rotate(0)" d="M0 -37.5 C 37.5 -56.25, 32.5 -115.0, 0 -125 C -32.5 -115.0, -37.5 -56.25, 0 -37.5 Z" fill="#D9A441"/>
+<path transform="translate(140 140) rotate(0)" d="M-11.25 -77.5 L0 -90.0 L11.25 -77.5" stroke="#F7F1E6" stroke-width="4.375" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(140 140) rotate(45)" d="M0 -37.5 C 37.5 -56.25, 32.5 -115.0, 0 -125 C -32.5 -115.0, -37.5 -56.25, 0 -37.5 Z" fill="#C2552F"/>
+<path transform="translate(140 140) rotate(45)" d="M-11.25 -77.5 L0 -90.0 L11.25 -77.5" stroke="#F7F1E6" stroke-width="4.375" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(140 140) rotate(90)" d="M0 -37.5 C 37.5 -56.25, 32.5 -115.0, 0 -125 C -32.5 -115.0, -37.5 -56.25, 0 -37.5 Z" fill="#D9A441"/>
+<path transform="translate(140 140) rotate(90)" d="M-11.25 -77.5 L0 -90.0 L11.25 -77.5" stroke="#F7F1E6" stroke-width="4.375" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(140 140) rotate(135)" d="M0 -37.5 C 37.5 -56.25, 32.5 -115.0, 0 -125 C -32.5 -115.0, -37.5 -56.25, 0 -37.5 Z" fill="#C2552F"/>
+<path transform="translate(140 140) rotate(135)" d="M-11.25 -77.5 L0 -90.0 L11.25 -77.5" stroke="#F7F1E6" stroke-width="4.375" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(140 140) rotate(180)" d="M0 -37.5 C 37.5 -56.25, 32.5 -115.0, 0 -125 C -32.5 -115.0, -37.5 -56.25, 0 -37.5 Z" fill="#D9A441"/>
+<path transform="translate(140 140) rotate(180)" d="M-11.25 -77.5 L0 -90.0 L11.25 -77.5" stroke="#F7F1E6" stroke-width="4.375" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(140 140) rotate(225)" d="M0 -37.5 C 37.5 -56.25, 32.5 -115.0, 0 -125 C -32.5 -115.0, -37.5 -56.25, 0 -37.5 Z" fill="#C2552F"/>
+<path transform="translate(140 140) rotate(225)" d="M-11.25 -77.5 L0 -90.0 L11.25 -77.5" stroke="#F7F1E6" stroke-width="4.375" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(140 140) rotate(270)" d="M0 -37.5 C 37.5 -56.25, 32.5 -115.0, 0 -125 C -32.5 -115.0, -37.5 -56.25, 0 -37.5 Z" fill="#D9A441"/>
+<path transform="translate(140 140) rotate(270)" d="M-11.25 -77.5 L0 -90.0 L11.25 -77.5" stroke="#F7F1E6" stroke-width="4.375" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(140 140) rotate(315)" d="M0 -37.5 C 37.5 -56.25, 32.5 -115.0, 0 -125 C -32.5 -115.0, -37.5 -56.25, 0 -37.5 Z" fill="#C2552F"/>
+<path transform="translate(140 140) rotate(315)" d="M-11.25 -77.5 L0 -90.0 L11.25 -77.5" stroke="#F7F1E6" stroke-width="4.375" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="140" cy="140" r="40.0" fill="#1F4D3A"/>
+<path d="M140 121.25 L158.75 140 L140 158.75 L121.25 140 Z" fill="#D9A441"/>
+<circle cx="140" cy="140" r="6.25" fill="#1F4D3A"/><text x="290" y="135" font-family="Fraunces, Georgia, serif" font-weight="700" font-size="92" fill="#1F4D3A" letter-spacing="-1">Ronnie Daisy</text><text x="294" y="191" font-family="DM Sans, Arial, sans-serif" font-weight="700" font-size="34" fill="#C2552F" letter-spacing="14">STUDIOS</text>
+</svg>

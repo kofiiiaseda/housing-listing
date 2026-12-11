@@ -1,0 +1,3 @@
+<FilesMatch "^(init|layout-top|layout-bottom|report-queries)\.php$">
+    Require all denied
+</FilesMatch>
